@@ -17906,13 +17906,13 @@ export function AppWorkbench() {
                 }
                 label={
                   // Only use provider name when actually swapping the brand
-                  // (icon-only marks need a text label). Off → always "Grok".
+                  // (icon-only marks need a text label). Off → product name.
                   replaceProviderBrandLogo &&
                   customRouteActive &&
                   activeCustomProvider
                     ? activeCustomProvider.name.trim() ||
                       activeCustomProvider.id
-                    : "Grok"
+                    : tr("app.name")
                 }
               />
               <SidebarUpdateButton t={tr} />

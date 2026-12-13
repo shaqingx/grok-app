@@ -22,9 +22,9 @@ use std::process::Command;
 use serde::Serialize;
 
 /// launchd label (must match plist `Label`).
-pub const LAUNCHD_LABEL: &str = "com.grokapp.desktop.schedules-keepalive";
+pub const LAUNCHD_LABEL: &str = "com.grokapp.dev.schedules-keepalive";
 
-const PLIST_FILENAME: &str = "com.grokapp.desktop.schedules-keepalive.plist";
+const PLIST_FILENAME: &str = "com.grokapp.dev.schedules-keepalive.plist";
 const SCRIPT_FILENAME: &str = "open-grok-for-schedules.sh";
 /// One-shot fire helper (not KeepAlive-installed).
 const ONESHOT_SCRIPT_FILENAME: &str = "fire-due-schedules.sh";

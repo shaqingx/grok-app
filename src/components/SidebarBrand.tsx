@@ -40,7 +40,7 @@ export function isSidebarBrandWordmark(brand: ProviderBrandId): boolean {
 export const SidebarBrand = memo(function SidebarBrand({
   replaceLogo = false,
   brandId = null,
-  label = "Grok",
+  label = "Grok Dev",
 }: SidebarBrandProps) {
   if (replaceLogo && brandId) {
     if (brandId === "deepseek") {
@@ -74,12 +74,12 @@ export const SidebarBrand = memo(function SidebarBrand({
     );
   }
 
-  // Preference off / no known brand: always Grok mark + "Grok" (never the
+  // Preference off / no known brand: always Grok mark + product name (never the
   // active provider name — that would look like a partial swap).
   return (
     <>
       <GrokLogo size={20} />
-      <span className="sidebar-brand-row__label">Grok</span>
+      <span className="sidebar-brand-row__label">{label}</span>
     </>
   );
 });

@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Grok",
+  "productName": "Grok Dev",
   "version": "0.2.18",
-  "identifier": "com.grokapp.desktop",
+  "identifier": "com.grokapp.dev",
   "build": {
     "beforeDevCommand": "pnpm dev:ui",
     "devUrl": "http://localhost:1421",
@@ -13,7 +13,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "Grok",
+        "title": "Grok Dev",
         "visible": false,
         "create": false,
         "width": 1200,

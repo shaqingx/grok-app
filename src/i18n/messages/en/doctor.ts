@@ -1,6 +1,6 @@
 /** English messages — domain: doctor */
 export const enDoctor = {
-  "setup.title": "Welcome to Grok",
+  "setup.title": "Welcome to Grok Dev",
   "setup.subtitle": "MIT · Unofficial desktop workbench for Grok Build",
   "setup.step.runtime": "Runtime",
   "setup.step.account": "Account",

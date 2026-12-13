@@ -16,7 +16,7 @@ use tauri::{AppHandle, Runtime};
 use tauri_plugin_notification::NotificationExt;
 
 /// Product bundle id (must match `tauri.conf.json` `identifier`).
-const APP_BUNDLE_ID: &str = "com.grokapp.desktop";
+const APP_BUNDLE_ID: &str = "com.grokapp.dev";
 
 /// Show a system notification.
 ///
@@ -116,7 +116,7 @@ pub fn request_permission_on_startup() {
                 tracing::debug!(
                     target: "desktop_notify",
                     error = %e,
-                    "set_application(com.grokapp.desktop) failed"
+                    "set_application(com.grokapp.dev) failed"
                 );
             }
         } else {

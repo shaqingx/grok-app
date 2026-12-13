@@ -614,7 +614,7 @@ pub fn run() {
                 tracing::warn!("tray setup: {e}");
             }
 
-            // macOS: pin notification delivery to com.grokapp.desktop and request
+            // macOS: pin notification delivery to com.grokapp.dev and request
             // UNUserNotificationCenter auth so Grok appears in System Settings.
             desktop_notify::request_permission_on_startup();
 

@@ -1,4 +1,4 @@
-//! App data roots: UI store under app data (`~/.grok-app` / Win: %APPDATA%/grok-app).
+//! App data roots: UI store under app data (`~/.grok-dev` / Win: %APPDATA%/grok-dev).
 //! Agent `GROK_HOME` defaults to shared CLI home (`~/.grok`); independent mode uses `agent-home`.
 
 use std::fs;
@@ -13,7 +13,7 @@ pub fn app_data_root() -> PathBuf {
     if let Ok(custom) = std::env::var("GROK_APP_HOME") {
         return PathBuf::from(custom);
     }
-    if let Some(proj) = ProjectDirs::from("com", "grokapp", "grok-app") {
+    if let Some(proj) = ProjectDirs::from("com", "grokapp", "grok-dev") {
         return proj.data_dir().to_path_buf();
     }
     // Fallback
@@ -24,10 +24,10 @@ fn dirs_fallback() -> PathBuf {
     #[cfg(target_os = "windows")]
     {
         if let Ok(appdata) = std::env::var("APPDATA") {
-            return PathBuf::from(appdata).join("grok-app");
+            return PathBuf::from(appdata).join("grok-dev");
         }
     }
-    crate::process_util::user_home().join(".grok-app")
+    crate::process_util::user_home().join(".grok-dev")
 }
 
 pub fn ensure_app_dirs() -> std::io::Result<PathBuf> {

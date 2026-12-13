@@ -787,8 +787,8 @@ pub fn open_session_window(
         .as_ref()
         .map(|s| s.trim())
         .filter(|s| !s.is_empty())
-        .map(|t| format!("Grok · {t}"))
-        .unwrap_or_else(|| "Grok".to_string());
+        .map(|t| format!("Grok Dev · {t}"))
+        .unwrap_or_else(|| "Grok Dev".to_string());
 
     if let Some(w) = app.get_webview_window(&label) {
         let _ = w.set_title(&win_title);

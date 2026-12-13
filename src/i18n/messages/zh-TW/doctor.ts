@@ -1,6 +1,6 @@
 /** Traditional Chinese messages — domain: doctor */
 export const zhTWDoctor = {
-  "setup.title": "歡迎使用 Grok",
+  "setup.title": "歡迎使用 Grok Dev",
   "setup.subtitle": "MIT · 非官方 · 本機 Grok Build 桌面控制台",
   "setup.step.runtime": "執行環境",
   "setup.step.account": "帳戶",

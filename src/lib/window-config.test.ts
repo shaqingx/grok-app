@@ -64,17 +64,17 @@ describe("window chrome", () => {
     expect(body).toMatch(/ensure_main_window_shell_integration/);
     expect(body).toMatch(/set_main_window_skip_taskbar/);
     const conf = JSON.parse(readFileSync(CONF_PATH, "utf8")) as { identifier?: string };
-    expect(conf.identifier).toBe("com.grokapp.desktop");
-    expect(body).toContain("com.grokapp.desktop");
+    expect(conf.identifier).toBe("com.grokapp.dev");
+    expect(body).toContain("com.grokapp.dev");
   });
 
-  it("base product identity is Grok", () => {
+  it("base product identity is Grok Dev", () => {
     const conf = JSON.parse(readFileSync(CONF_PATH, "utf8")) as {
       productName?: string;
       app: { windows: Array<{ title?: string }> };
     };
-    expect(conf.productName).toBe("Grok");
-    expect(conf.app.windows[0]!.title).toBe("Grok");
+    expect(conf.productName).toBe("Grok Dev");
+    expect(conf.app.windows[0]!.title).toBe("Grok Dev");
   });
 
   it("uses window-vibrancy for native frosted glass on macOS", () => {
